@@ -1,5 +1,7 @@
 # LoRA на банковских запросах и отзывах Яндекс Карт
 
+**Показ без запуска:** [тетрадка с готовыми выводами](Practicum-executed.ipynb) · [посмотреть в Colab](https://colab.research.google.com/github/SergeevVladislav/misis-lora-seminar/blob/main/Practicum-executed.ipynb) · [скачать HTML со встроенным звуком и графиками](https://raw.githubusercontent.com/SergeevVladislav/misis-lora-seminar/main/Practicum-demo.html?download=1).
+
 [![Открыть в Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SergeevVladislav/misis-lora-seminar/blob/main/Practicum.ipynb)
 
 Команда обучает два независимых адаптера Qwen3-0.6B. Первый определяет намерение по русской расшифровке MInDS-14 (80 обучающих и 24 тестовых высказывания). Второй предсказывает группу пользовательской оценки отзыва о банке на Яндекс Картах (96 обучающих и 30 тестовых отзывов). В каждой задаче сравниваются инструкция, инструкция с примерами и LoRA.
